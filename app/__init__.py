@@ -23,6 +23,7 @@ def createApp():
     app.config.from_object(config_class)
     app.config["APP_ENV"] = env
     app.config["REQUIRED_CONFIGS"] = getattr(config_class, "REQUIRED_CONFIGS", [])
+    app.config["MAIL_DEFAULT_SENDER"] = os.getenv("MAIL_DEFAULT_SENDER")
 
     validate_config(app)
 
