@@ -65,7 +65,7 @@ class AuthServices:
         try:
             msg = Message(
                 subject="OTP to verify your email",
-                sender=current_app.config.get("MAIL_USERNAME"),
+                sender=current_app.config.get("MAIL_DEFAULT_SENDER"),
                 recipients=[email],
             )
             msg.body = f'Your OTP to verify your email is {otp_str}'

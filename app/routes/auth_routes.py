@@ -257,7 +257,7 @@ def forgot_password():
     if result is not None:
         msg = Message(
             subject="Password Reset",
-            sender=current_app.config.get("MAIL_USERNAME"),
+            sender=current_app.config.get("MAIL_DEFAULT_SENDER"),
             recipients=[email],
         )
         frontend_url = current_app.config.get("FRONTEND_URL", "http://localhost:5000").rstrip("/")
