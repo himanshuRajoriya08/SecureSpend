@@ -1,4 +1,4 @@
-# Ledger Expense Tracker
+# SecureSpend | Expense Management System 
 
 A full-stack Flask expense tracker with authentication, ownership-protected transactions, email verification, password recovery, and a responsive browser interface.
 
